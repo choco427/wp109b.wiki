@@ -1,1 +1,4 @@
-Welcome to the wp109b wiki!
+# my note
+
+* [week1](week1.md)
+
