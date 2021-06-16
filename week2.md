@@ -9,6 +9,5 @@
 
 外距（margin）：HTML標籤和HTML標籤之間的距離
 
-CSS Box Model.png
+
 參考資料：http://www.w3schools.com/css/css_boxmodel.asp
-廣告
