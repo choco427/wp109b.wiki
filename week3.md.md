@@ -42,6 +42,5 @@ CSS Combinators
 相鄰兄弟選擇器 (en-US)（Adjacent sibling combinator）
 + 選擇緊接在後的元素，並共享父元素。
 語法: A + B
-範例: h2 + p 套用所有 緊接在 <h2> (en-US) 元素後的 <p> (en-US) 元素，並擁有 <h2> (en-US) 的父元素。
 # CSS Color Names
 ![color names](https://www.syncfusion.com/books/w3_css_succinctly/Images/w3-css-colors.png)
