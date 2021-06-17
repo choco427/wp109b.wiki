@@ -25,7 +25,7 @@ ID選擇器 (en-US)（ID selector）
 用以選擇所有符合指定屬性的元素。
 語法: [attr] [attr=value] [attr~=value] [attr|=value] [attr^=value] [attr$=value] [attr*=value]
 範例: [autoplay] 將會套用含有 autoplay 屬性的元素。(不論這個屬性的值是什麼)。
-# CSS Combinators
+CSS Combinators
 組合選擇器
 後代選擇器（Descendant combinator）
   (空格) 用以選擇某個元素後代的元素。
