@@ -1,5 +1,5 @@
 #CSS OVERFLOW
-```css
+```html
 <!DOCTYPE html>
 <html>
 <head>
