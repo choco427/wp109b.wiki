@@ -1,4 +1,4 @@
-CSS overflow
+# CSS overflow
 overflow: auto;　//預設會自動使用捲軸
 overflow:visible;　 //顯示的文字或圖片會直接超出範圍，不使用捲軸。
 overflow:hidden;　//自動隱藏超出的文字或圖片。
